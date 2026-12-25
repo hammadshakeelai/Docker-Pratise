@@ -1,0 +1,14 @@
+services:
+  worker-a:
+    image: pdc-ka-worker:1.0
+    environment:
+      START: "1"
+      END: "69"
+  worker-b:
+    image: pdc-ka-worker:1.0
+    environment:
+      START: "51"
+      END: "169"
+  coordinator:
+    image: pdc-ka-worker:1.0
+    command: ["python", "coordinator.py"]
